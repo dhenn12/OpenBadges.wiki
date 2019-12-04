@@ -16,15 +16,16 @@
 ### Admin
 * GET all users
 * POST one global badge
-* DELETE one global badge
+* PUT one global badge
+* PUT one global badge ("DELETE" - make hidden, inactive)
 
 ### Course
 * POST create course
 * POST create local badge(s)
 * GET all courses (filter)
 * GET one course
-* DELETE one course
-* DELETE one local badge
+* PUT one course ("DELETE" - make hidden, inactive)
+* PUT one local badge ("DELETE" - make hidden, inactive)
 * GET mail/ pdf with all Badges?
 
 
