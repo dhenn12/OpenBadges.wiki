@@ -22,8 +22,7 @@
 * PUT one global badge ("DELETE" - make hidden, inactive)
 
 ### Course
-* POST create course
-* POST create local badge(s)
+* POST create course and local badge(s)
 * GET all courses (filter)
 * GET one course
 * PUT one course ("DELETE" - make hidden, inactive)
