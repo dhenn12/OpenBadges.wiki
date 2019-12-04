@@ -6,10 +6,12 @@
 * POST sign in
 * POST sign out
 * POST refresh token
+* POST reset password
 
 ### User
 * GET one user
-* PUT one user
+* PUT one user (user information)
+* PUT one user (assigne badge)
 * DELETE one user
 * PUT course (register)
 
