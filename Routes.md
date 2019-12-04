@@ -25,6 +25,7 @@
 * GET one course
 * DELETE one course
 * DELETE one local badge
+* GET mail/ pdf with all Badges?
 
 
 
