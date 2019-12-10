@@ -6,6 +6,7 @@
 - [x] POST sign in
 - [x] POST sign out
 - [x] POST refresh token
+- [x] POST request reset password
 - [x] POST reset password
 
 ### User
