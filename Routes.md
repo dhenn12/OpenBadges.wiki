@@ -17,7 +17,8 @@
 - [ ] PUT course (register)
 
 ### Admin
-- [ ] GET all users
+- [x] POST sign up
+- [x] POST sign in
 - [ ] POST one global badge
 - [ ] PUT one global badge
 - [ ] PUT one global badge ("DELETE" - make hidden, inactive)
