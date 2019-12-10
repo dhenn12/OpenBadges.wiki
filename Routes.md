@@ -10,7 +10,7 @@
 - [x] POST reset password
 
 ### User
-- [ ] GET me
+- [x] GET me
 - [ ] PUT me (user information)
 - [ ] PUT me (assigne badge)
 - [ ] DELETE one user
