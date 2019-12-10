@@ -10,15 +10,17 @@
 - [x] POST reset password
 
 ### User
-- [ ] GET one user
-- [ ] PUT one user (user information)
-- [ ] PUT one user (assigne badge)
+- [ ] GET me
+- [ ] PUT me (user information)
+- [ ] PUT me (assigne badge)
 - [ ] DELETE one user
 - [ ] PUT course (register)
 
 ### Admin
 - [x] POST sign up
 - [x] POST sign in
+- [ ] GET all users
+- [ ] GET one user
 - [ ] POST one global badge
 - [ ] PUT one global badge
 - [ ] PUT one global badge ("DELETE" - make hidden, inactive)
