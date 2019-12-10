@@ -19,8 +19,8 @@
 ### Admin
 - [x] POST sign up
 - [x] POST sign in
-- [ ] GET all users
-- [ ] GET one user
+- [x] GET all users
+- [x] GET one user
 - [ ] POST one global badge
 - [ ] PUT one global badge
 - [ ] PUT one global badge ("DELETE" - make hidden, inactive)
