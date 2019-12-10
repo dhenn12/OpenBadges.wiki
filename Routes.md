@@ -11,9 +11,9 @@
 
 ### User
 - [x] GET me
-- [ ] PUT me (user information)
+- [x] PUT me (user information)
 - [ ] PUT me (assigne badge)
-- [ ] DELETE one user
+- [x] DELETE one user
 - [ ] PUT course (register)
 
 ### Admin
