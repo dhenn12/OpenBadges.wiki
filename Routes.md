@@ -27,11 +27,11 @@
 
 ### Course
 - [ ] POST create course and local badge(s)
-- [ ] GET all courses (filter)
+- [x] GET all courses (filter)
 - [ ] GET all users registered for the course
-- [ ] GET one course
+- [x] GET one course
 - [ ] PUT one course ("DELETE" - make hidden, inactive)
-- [ ] PUT one local badge ("DELETE" - make hidden, inactive)
+- [x] PUT one local badge ("DELETE" - make hidden, inactive)
 - [ ] GET mail/ pdf with all Badges?
 
 
