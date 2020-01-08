@@ -14,7 +14,7 @@
 - [x] PUT me (user information)
 - [ ] PUT me (assigne badge)
 - [x] DELETE one user
-- [ ] PUT course (register)
+- [x] PUT course (register)
 
 ### Admin
 - [x] POST sign up
