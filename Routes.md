@@ -21,19 +21,25 @@
 - [x] POST sign in
 - [x] GET all users
 - [x] GET one user
-- [ ] POST one global badge
-- [ ] PUT one global badge
-- [ ] PUT one global badge ("DELETE" - make hidden, inactive)
+
 
 ### Course
-- [x] POST create course and local badge(s)
+- [x] POST create course
 - [x] GET all courses (filter)
 - [x] GET all users registered for the course
 - [x] GET one course
 - [ ] PUT one course ("DELETE" - make hidden, inactive)
-- [ ] PUT one local badge ("DELETE" - make hidden, inactive)
 - [ ] GET mail/ pdf with all Badges?
 
+### Badge
+- [x] GET all badges
+- [ ] GET all badges from one user
+- [x] POST one local badge
+- [x] POST one global badge
+- [ ] PUT one local badge
+- [x] PUT one global badge
+- [ ] PUT one global badge ("DELETE" - make hidden, inactive)
+- [ ] PUT one local badge ("DELETE" - make hidden, inactive)
 
 
 
