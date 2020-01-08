@@ -12,7 +12,7 @@
 ### User
 - [x] GET me
 - [x] PUT me (user information)
-- [ ] PUT me (assigne badge)
+- [x] PUT me (assigne badge)
 - [x] DELETE one user
 - [x] PUT course (register)
 
