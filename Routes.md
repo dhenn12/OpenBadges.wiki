@@ -22,7 +22,7 @@
 - [x] GET all users
 - [x] GET one user
 - [ ] GET all participants of a course
-- [] GET all badges (params: userId, issuerId, name, description)
+- [ ] GET all badges (params: userId, issuerId, name, description)
 
 
 ### Course
@@ -35,7 +35,7 @@
 - [ ] GET mail/ pdf with all Badges?
 
 ### Badge
-- [x] GET all (my) badges (params: me=true,issuerId, name, description)
+- [x] GET all (my) badges (params: me=true, issuerId, name, description)
 - [x] POST one local badge
 - [x] POST one global badge
 - [x] PUT one local badge ???
