@@ -21,25 +21,24 @@
 - [x] POST sign in
 - [x] GET all users
 - [x] GET one user
+- [ ] GET all participants of a course
+- [] GET all badges (params: userId, issuerId, name, description)
 
 
 ### Course
 - [x] POST create course
 - [x] GET all courses (filter)
-- [x] GET all users registered for the course ???
+- [x] GET all users registered for the course
 - [x] GET one course
+- [ ] PUT one course (information)
 - [x] PUT one course ("DELETE" - make hidden, inactive)
 - [ ] GET mail/ pdf with all Badges?
 
 ### Badge
-- [x] GET all badges (params: userId, issuerId, name, description)
+- [x] GET all (my) badges (params: me=true,issuerId, name, description)
 - [x] POST one local badge
 - [x] POST one global badge
 - [x] PUT one local badge ???
 - [x] PUT one global badge ???
 - [ ] PUT one global badge ("DELETE" - make hidden, inactive)
 - [ ] PUT one local badge ("DELETE" - make hidden, inactive)
-
-
-
-
