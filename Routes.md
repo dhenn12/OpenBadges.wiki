@@ -22,7 +22,7 @@
 - [x] GET all users
 - [x] GET one user
 - [ ] GET all participants of a course
-- [ ] GET all badges (params: userId, issuerId, name, description)
+- [x] GET all badges (params: userId, issuerId, name, description)
 
 
 ### Course
