@@ -30,7 +30,7 @@
 - [x] GET all courses (filter)
 - [x] GET all users registered for the course
 - [x] GET one course
-- [ ] PUT one course (information)
+- [x] PUT one course (information)
 - [x] PUT one course ("DELETE" - make hidden, inactive)
 - [ ] GET mail/ pdf with all Badges?
 
