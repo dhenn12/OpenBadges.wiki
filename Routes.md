@@ -35,7 +35,8 @@
 - [ ] GET mail/ pdf with all Badges?
 
 ### Badge
-- [x] GET all (my) badges (params: me=true, issuerId, name, description)
+- [x] GET all badges (params: me=true, issuerId, name, description)
+- [x] GET my badges
 - [x] POST one local badge
 - [x] POST one global badge
 - [x] PUT one local badge ???
